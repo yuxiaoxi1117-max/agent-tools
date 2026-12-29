@@ -23,16 +23,27 @@ A collection of agent skills and tools I use and maintain. Skills live under `sk
 
 ## Install
 
-Claude Code:
+Install every skill at once:
 
 ```bash
-cp -r skills/<skill-name> ~/.claude/skills/
+git clone https://github.com/yuxiaoxi1117-max/agent-tools.git
+cd agent-tools
+bash scripts/install.sh claude    # or: copilot | cursor | codex | agents | project
 ```
 
-GitHub Copilot:
+Or copy a single skill folder into your agent's skills directory, keeping
+the folder name equal to the skill name (`~/.claude/skills/` for Claude
+Code, `~/.copilot/skills/` for GitHub Copilot, `~/.agents/skills/` shared
+by Copilot, Cursor and Codex; `.claude/skills/` inside a repo is read by
+Claude Code, Copilot and Cursor).
 
-```bash
-cp -r skills/<skill-name> ~/.copilot/skills/
-```
+## How skills get invoked
 
-Start a new session and invoke the skill by name, or let the agent pick it up from the description.
+You do not have to name a skill. Each `SKILL.md` carries a `description`
+that acts as the trigger: the agent sees every installed skill's name and
+description up front, matches your request against them, and loads the full
+instructions only when one fits (progressive disclosure). Naming a skill
+explicitly — "use prompt-forge" or a slash command where supported — is
+the fallback for when you want a specific one regardless of the match.
+That is why descriptions here are written as when-to-use triggers, not
+summaries.
