@@ -15,6 +15,8 @@ A collection of agent skills and tools I use and maintain. Skills live under `sk
 
 [docs/poteto-field-notes.md](docs/poteto-field-notes.md) — dated notes from lauren (@poteto)'s posts on prompting and agent working methods, what each one changed in this repo, and what was recorded as an extension instead of absorbed.
 
+[docs/ai-agent-radar.md](docs/ai-agent-radar.md) — dated notes on trending AI skills and reusable agent-building experience from public sources, with a selection bar and security notes for third-party skills.
+
 ## Install
 
 Claude Code:
