@@ -1,1 +1,28 @@
-# agent-tools
+# Agent Tools
+
+A collection of agent skills and tools I use and maintain. Skills live under `skills/`; each is a single `SKILL.md` (plus references where noted) that works with skill-aware agents such as Claude Code and GitHub Copilot: copy the folder into your skills directory, keeping the folder name equal to the skill name.
+
+| Skill | What it does |
+|---|---|
+| [universal-strategic-intelligence](skills/universal-strategic-intelligence/) | Deep requirement elicitation for ambitious, vague goals: restate before executing, one question at a time, expert-vocabulary rewrite, deepen rather than widen, graded checkable evidence. Also on [Agensi](https://www.agensi.io/skills/universal-strategic-intelligence). Standalone repo: [Universal-Strategic-Intelligence-Skill](https://github.com/yuxiaoxi1117-max/Universal-Strategic-Intelligence-Skill) |
+| [prompt-forge](skills/prompt-forge/) | Turn a rough idea, task or draft into one short, copy-ready prompt, applying lauren (@poteto)'s eight principles plus shift-left and the three elemental skills. Also on [Agensi](https://www.agensi.io/skills/prompt-forge-turn-rough-ideas-into-efficient-prompts). Standalone repo: [prompt_forge](https://github.com/yuxiaoxi1117-max/prompt_forge) |
+| [human-writing](skills/human-writing/) | Rewrite Chinese or English text without AI flavor: cut padding, formulaic rhythm and chat residue while preserving facts, certainty, genre and voice. Adapted from blader/humanizer and op7418/Humanizer-zh (MIT). |
+| [in-your-own-words](skills/in-your-own-words/) | Explicit-invocation only: restate the user's goal and problem in your own words before doing anything else. From backnotprop/pstack (upstream cursor/plugins/pstack). |
+| [agent-framework-audit](skills/agent-framework-audit/) | Audit and fix a multi-agent framework: leader/worker dispatch, deterministic routing, tool readiness, guardrail tests, and three-way merging an updated variant into an internal one without losing internal-only features. |
+| [github-safe-snapshot-publishing](skills/github-safe-snapshot-publishing/) | Publish a local folder to GitHub safely: desensitize and scan before the first push, verify repository visibility, batch large pushes, diagnose 403s. |
+
+## Install
+
+Claude Code:
+
+```bash
+cp -r skills/<skill-name> ~/.claude/skills/
+```
+
+GitHub Copilot:
+
+```bash
+cp -r skills/<skill-name> ~/.copilot/skills/
+```
+
+Start a new session and invoke the skill by name, or let the agent pick it up from the description.
