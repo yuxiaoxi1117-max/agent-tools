@@ -37,6 +37,23 @@ the last resort, kept only for judgment that cannot be mechanized.
 - Parallelize independent work explicitly in the routing contract, not by
   hoping the leader notices.
 
+## Split strategy from delivery
+
+- At scale, split the org into two wings under the human: a strategy wing
+  (priorities, backlog triage, empirical research, formalizing requests
+  into actionable specs) and a delivery wing (building, review, landing).
+  The human approves design and key decisions only; everything else is
+  delegated or mechanized.
+- Managers are persistent; workers are ephemeral. Each wing spawns
+  short-lived swarms per task instead of keeping a standing team of
+  named agents whose context rots.
+- Exactly one role writes to the protected branch (a "lander"): executors
+  propose, the lander merges after gates pass. Enforce single-writer in
+  permissions or branch protection, not in prose.
+- Specialize by failure mode, not by seniority: a performance specialist
+  owns performance work end to end, general executors own the rest, and
+  the routing table decides which queue a task enters.
+
 ## Tools are readiness, not hope
 
 - Each agent declares its tools explicitly; wildcards hide missing-tool

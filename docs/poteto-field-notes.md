@@ -48,6 +48,52 @@ The skill files themselves are not public; only the structure is known.
   empirically, and keep the human in the loop until they are fleshed out
   and evaluated.
 
+## 2026-12-30 — agent org chart: strategy wing, delivery wing, one lander
+
+She posted an org chart for her new project ("we hired an engineering
+manager!"): the human approves design and key decisions; below, a
+Researcher wing owns strategy and priorities (backlog triage, empirical
+research, formalizing requests) and an Engineering Manager wing owns
+building, review and landing (general executor, a performance specialist,
+and a Lander as the only writer to main). Both wings spawn short-lived
+agent swarms as needed. Her reported figures (5,386 commits to main in
+seven days, 3 reverts) are self-reported, not independently verified.
+The 2026-12-29 stats post is the same project one day earlier:
+coordinator project managing two others, light on skills and unstructured
+text, heavy on mechanical enforcement — an extension of shift-left,
+recorded here rather than absorbed separately.
+
+- Absorbed into building-agent-frameworks as "Split strategy from
+  delivery": two wings under the human, persistent managers with
+  ephemeral workers, single-writer landing enforced by permissions, and
+  specialization by failure mode.
+- Source note: x.com returned 403 to the unauthenticated browser on
+  2026-12-31; the chart's detail comes from secondary readings of her
+  post images (ai-on-x digest, AITOP), cross-checked against each other,
+  not from the original post text.
+
+## 2026-12-31 — high-conviction check
+
+She posted a new prompt she is trying: ask the recommender whether they
+have high conviction in their recommendations and would stake something
+real on the decisions, adding that it is a good question for teammates
+too. She reported no results yet.
+
+- Absorbed as its own skill, [conviction-check](../skills/conviction-check/),
+  not folded into prompt-forge: the trigger is reviewing recommendations
+  already given (by an agent or a person), not forging a prompt. The
+  ranking, cutting and falsifier steps are our operationalization; her
+  post is the question itself.
+- Source note: x.com returned 403 to the unauthenticated browser again on
+  2027-01-01; the post text comes from secondary readings (vibeleaderboard
+  intel digest, ai-roundup, vsnews timeline), cross-checked against each
+  other, not from the original post.
+- Same window, recorded not absorbed: 2026-12-31 "unironically used
+  Navier-Stokes in a prompt" (expert-vocabulary lever in action), her
+  switch of daily driver to Grok 5 and the zero-dependency 3D scenes, and
+  2027-01-01 reposts of others' Grok 5 work — model preference and demos,
+  not working method.
+
 ## Extensions noted, not absorbed
 
 - 2026-12-09 — language as agent harness: extends "prune unstructured text".
