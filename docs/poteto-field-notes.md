@@ -94,6 +94,27 @@ too. She reported no results yet.
   2027-01-01 reposts of others' Grok 5 work — model preference and demos,
   not working method.
 
+## 2027-01-01 — performance prompts: limits of physics
+
+She posted her new favorite performance prompts: on hot paths, reject
+workarounds and fix root causes, treating caching, timeouts, limits and
+caps as a crutch until the code is fast; compute the hardware limit
+(bandwidth, cycles, cores, frame time), iterate toward it, keep only
+measured gains, and leave cold bugfixes simple. No benchmarks were
+reported with the post; it is a recipe, not a result.
+
+- Absorbed as its own skill,
+  [performance-optimization](../skills/performance-optimization/), not
+  folded into prompt-forge: the trigger is doing or reviewing speed
+  work, and the new content beyond the no-quick-fix and empirical levers
+  is operational — a computed theoretical ceiling as the target, named
+  crutch patterns, and hot/cold triage. The benchmark and CI-gate steps
+  are our operationalization.
+- Source note: x.com returned 403 to the unauthenticated browser again on
+  2027-01-02; the post text comes from secondary readings
+  (vibeleaderboard intel digest, llm-digest, todayforai quoting the
+  post), cross-checked against each other, not from the original post.
+
 ## Extensions noted, not absorbed
 
 - 2026-12-09 — language as agent harness: extends "prune unstructured text".
